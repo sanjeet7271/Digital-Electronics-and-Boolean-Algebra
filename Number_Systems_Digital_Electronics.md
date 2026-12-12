@@ -39,10 +39,7 @@ the number of distinct digits or symbols it uses.
 
 **Example: Convert `1011₂` to decimal.**
 
-\[ 1011_2 = 1 `\times 2`{=tex}\^3 + 0 `\times 2`{=tex}\^2 + 1
-`\times 2`{=tex}\^1 + 1 `\times 2`{=tex}\^0 \]
-
-\[ = 8 + 0 + 2 + 1 = 11\_{10} \]
+(1011) base 2 = 1x2^3 + 0x2^2 + 1x2^1 + 1x2^0 = 8 + 0 + 2 + 1 = 11 (decimal)
 
 ### 2.3 Octal Number System (Base 8)
 
