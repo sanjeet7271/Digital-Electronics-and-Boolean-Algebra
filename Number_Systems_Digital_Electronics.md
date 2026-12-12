@@ -49,10 +49,7 @@ the number of distinct digits or symbols it uses.
 
 **Example: Convert `157₈` to decimal.**
 
-\[ 157_8 = 1 `\times 8`{=tex}\^2 + 5 `\times 8`{=tex}\^1 + 7
-`\times 8`{=tex}\^0 \]
-
-\[ = 64 + 40 + 7 = 111\_{10} \]
+(1570) base 8 = 1x8^2 + 5x8^1 + 7x8^0 = 64 + 40 + 7 = 111 (decimal, i.e base 10)
 
 ### 2.4 Hexadecimal Number System (Base 16)
 
@@ -72,9 +69,7 @@ the number of distinct digits or symbols it uses.
 
 **Example: Convert `2A₁₆` to decimal.**
 
-\[ 2A\_{16} = 2 `\times 16`{=tex}\^1 + 10 `\times 16`{=tex}\^0 \]
-
-\[ = 32 + 10 = 42\_{10} \]
+(2A) base 16 = 2x16^1 + 10x16^0 = 32 + 10 = 42 (decimal)
 
 ## 3. Number System Conversion
 
