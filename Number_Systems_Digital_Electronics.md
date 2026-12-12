@@ -26,7 +26,7 @@ the number of distinct digits or symbols it uses.
 
 **Example:**
 
-\[ 245\_{10} = 2 `\times 10`{=tex}\^2 + 4 `\times 10`{=tex}\^1 + 5
+(245) base 10 = 2*10^2 + 4*10^1 + 5
 `\times 10`{=tex}\^0 \]
 
 \[ = 200 + 40 + 5 = 245 \]
