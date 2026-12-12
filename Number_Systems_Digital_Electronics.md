@@ -26,9 +26,7 @@ the number of distinct digits or symbols it uses.
 
 **Example:**
 
-(245) base 10 = 2*10^2 + 4*10^1 + 5*2^0
-
-\[ = 200 + 40 + 5 = 245 \]
+(245) base 10 = 2x10^2 + 4x10^1 + 5x2^0 = 200 + 40 + 5 = 245
 
 ### 2.2 Binary Number System (Base 2)
 
