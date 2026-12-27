@@ -326,3 +326,300 @@ on:
 
 Practise conversion problems step by step and check each result by
 converting it back to the original number system.
+
+
+Let's learn how to convert **Binary fractions into Decimal, Octal and Hexadecimal** step by step. This is an important numerical topic for Bihar TRE 4 Computer Science.
+
+We will use this example:
+
+\\[ (1011.1101)\_2 \\]
+
+We need to convert it into:
+
+1. Decimal (Base 10)
+2. Octal (Base 8)
+3. Hexadecimal (Base 16)
+
+# **1. Binary to Decimal (including fractions)**
+
+**Rule:** Multiply each binary digit by its corresponding power of 2.
+
+- Left side of decimal point: \\(2^0,2^1,2^2...\\)
+- Right side of decimal point: \\(2^{-1},2^{-2},2^{-3}...\\)
+
+**Understand the place values**
+
+**2³**
+
+## **1**
+
+8
+
+**2²**
+
+## **0**
+
+4
+
+**2¹**
+
+## **1**
+
+2
+
+**2⁰**
+
+## **1**
+
+1
+
+**2⁻¹**
+
+## **1**
+
+0.5
+
+**2⁻²**
+
+## **1**
+
+0.25
+
+**2⁻³**
+
+## **0**
+
+0.125
+
+**2⁻⁴**
+
+## **1**
+
+0.0625
+
+First four positions are integer; last four are fractional.
+
+**Step 1: Calculate integer portion (1011)**
+
+\\[ =1(8)+0(4)+1(2)+1(1) \\]
+
+\\[ =8+0+2+1=11 \\]
+
+**Step 2: Calculate fractional portion (.1101)**
+
+\\[ =1(0.5)+1(0.25)+0(0.125)+1(0.0625) \\]
+
+\\[ =0.5+0.25+0+0.0625 \\]
+
+\\[ =0.8125 \\]
+
+**Step 3: Add both portions**
+
+\\[ =11+0.8125 \\]
+
+Final Answer
+
+\\[ \boxed{(1011.1101)\_2=(11.8125)\_{10}} \\]
+
+# **2. Binary to Octal (including fractions)**
+
+**Rule:** Group binary digits into sets of 3.
+
+- Integer portion: Group from RIGHT to LEFT.
+- Fractional portion: Group from LEFT to RIGHT.
+- Add zeros wherever necessary to complete a group.
+
+Example:
+
+\\[ (1011.1101)\_2 \\]
+
+**Step 1: Group the integer portion**
+
+```plaintext
+Binary:  001 011
+           1   3
+```
+
+We added two zeros on the left to complete groups of three.
+
+**Step 2: Group the fractional portion**
+
+```plaintext
+Binary:  110 100
+           6   4
+```
+
+We added two zeros on the right to complete the last group.
+
+**Step 3: Convert each group into octal**
+
+| Binary | Octal |
+| ------ | ----- |
+| 001    | 1     |
+| 011    | 3     |
+| 110    | 6     |
+| 100    | 4     |
+
+Final Answer
+
+\\[ \boxed{(1011.1101)\_2=(13.64)\_8} \\]
+
+# **3. Binary to Hexadecimal (including fractions)**
+
+**Rule:** Group binary digits into sets of 4.
+
+- Integer portion: Group from RIGHT to LEFT.
+- Fractional portion: Group from LEFT to RIGHT.
+- Add zeros to complete groups.
+
+Example:
+
+\\[ (1011.1101)\_2 \\]
+
+**Step 1: Group integer portion**
+
+```plaintext
+1011 = B
+```
+
+**Step 2: Group fractional portion**
+
+```plaintext
+1101 = D
+```
+
+**Step 3: Convert into hexadecimal**
+
+| Binary | Decimal | Hexadecimal |
+| ------ | ------- | ----------- |
+| 1011   | 11      | B           |
+| 1101   | 13      | D           |
+
+Final Answer
+
+\\[ \boxed{(1011.1101)\_2=(B.D)\_{16}} \\]
+
+# **4. Final comparison of all three conversions**
+
+**Original binary number**
+
+# **1011.1101**
+
+**Decimal (Base 10)**
+
+# **11.8125**
+
+**Octal (Base 8)**
+
+# **13.64**
+
+**Hexadecimal (Base 16)**
+
+# **B.D**
+
+# **5. Important formulas to remember for TRE 4**
+
+| Conversion           | Method                    |
+| -------------------- | ------------------------- |
+| Binary → Decimal     | Multiply by powers of 2   |
+| Binary → Octal       | Group 3 bits              |
+| Binary → Hexadecimal | Group 4 bits              |
+| Octal → Binary       | Each octal digit = 3 bits |
+| Hexadecimal → Binary | Each hex digit = 4 bits   |
+
+**Very important grouping rule:**
+
+**Integer side**
+
+## **Right → Left**
+
+**Fraction side**
+
+## **Left → Right**
+
+- Octal: Groups of 3 bits.
+- Hexadecimal: Groups of 4 bits.
+
+# **6. Practice questions – TRE 4 level**
+
+Try these five questions.
+
+**Numerical practice**
+
+5/5 attempted
+
+**Q1. Convert (110.101)₂ into decimal.**
+
+A. 6.625
+
+B. 6.5
+
+C. 6.75
+
+D. 6.125
+
+**Correct!**
+
+4 + 2 + 0.5 + 0.125 = 6.625.
+
+**Q2. Convert (101.101)₂ into octal.**
+
+A. 5.5
+
+B. 5.4
+
+C. 5.6
+
+D. 5.2
+
+**Correct!**
+
+Integer 101 = 5; fractional 101 = 5. Answer 5.5₈.
+
+**Q3. Convert (1111.1111)₂ into hexadecimal.**
+
+A. F.F
+
+B. E.F
+
+C. F.E
+
+D. F.8
+
+**Correct!**
+
+1111 = F on both sides of the binary point.
+
+**Q4. Convert (0.101)₂ into decimal.**
+
+A. 0.625
+
+B. 0.75
+
+C. 0.5
+
+D. 0.875
+
+**Correct!**
+
+0.5 + 0 + 0.125 = 0.625.
+
+**Q5. Convert (10.11)₂ into octal.**
+
+A. 2.6
+
+B. 2.3
+
+C. 2.4
+
+D. 2.5
+
+**Correct!**
+
+Integer 010 = 2; fraction 110 = 6. Answer 2.6₈.
+
+**Score: 5/5**
+
+Reset test
+
+**My recommendation:** Practise binary fractions particularly carefully. Questions can ask you to convert the same binary number into all three number systems, so learn both the place-value method and the grouping method.
