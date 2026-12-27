@@ -67,6 +67,28 @@ the number of distinct digits or symbols it uses.
   E                                14
   F                                15
 
+
+  In the Hexadecimal Number System (Base 16), alphabets A to F represent decimal values 10 to 15.
+Alphabet	Decimal value	4-bit Binary	Hexadecimal
+A	10	1010	A
+B	11	1011	B
+C	12	1100	C
+D	13	1101	D
+E	14	1110	E
+F	15	1111	F
+Complete hexadecimal representation:
+0 1 2 3 4 5 6 7 8 9 A B C D E F
+Decimal equivalent: 0 to 15
+
+Remember:
+- A = 10
+- B = 11
+- C = 12
+- D = 13
+- E = 14
+- F = 15
+Important: Hexadecimal uses 0–9 and A–F. It does not use G, H, I, etc.
+
 **Example: Convert `2A₁₆` to decimal.**
 
 (2A) base 16 = 2x16^1 + 10x16^0 = 32 + 10 = 42 (decimal)
