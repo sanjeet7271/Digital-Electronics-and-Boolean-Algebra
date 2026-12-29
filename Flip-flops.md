@@ -79,9 +79,13 @@ A Flip-Flop can store:
 - 0 = LOW
 - 1 = HIGH
 
-[What is a D Flip-Flop ??? (Using Discrete Transistors)](https://images.openai.com/static-rsc-4/MdSzZXRnn3ZABDfmWhkDmTYpoJcT1NxhLENB-CKRYyTGHZdbn6nY7Yu6ekZVAv8gLXcu861Mbe610KbNUcKC7m45WpueDRhX4nFYBcXdFtR3-4TIIFD1T5JoerpvidGEqPDMVVUV1NYTTDPeRsSbFKVgCB5GSW3y2yYA2oiCZiU?purpose=inline)
+[What is a D Flip-Flop ??? (Using Discrete Transistors)
+<img width="515" height="302" alt="image" src="https://github.com/user-attachments/assets/399e9028-5005-4160-9d0a-228fbef2fb9d" />
 
-[0creativeengineering0.blogspot.com](https://0creativeengineering0.blogspot.com/2019/03/what-is-d-flip-flop-using-discrete.html?utm_source=chatgpt.com)
+
+[0creativeengineering0.blogspot.com]
+<img width="461" height="440" alt="image" src="https://github.com/user-attachments/assets/99787900-2175-4dfd-af21-856254f97a25" />
+
 
 ### **Flip-Flop vs Latch**
 
@@ -96,13 +100,17 @@ A Flip-Flop can store:
 
 There are four basic types:
 
-[File:SR (NAND) Flip-flop.svg - Wikimedia Commons](https://images.openai.com/static-rsc-4/iUi7AlDWT9Q8iyLfcgVlwpkFU48PNoqYKP4g_36v1xzaxjQmRYpvnnIdU-tVzWE1_xlfROlMJA92yvqHlgOMXhNSuQpQM8F5niCn2tMTGGL4kUrL6Ocag-xJz2pFWfJTL1Uq_QzGrmqkw3ZYcHqK8ZmAOXtg05KjON6umdvJSoY?purpose=inline)
+[File:SR (NAND) Flip-flop.svg - Wikimedia Commons]
+
+<img width="556" height="516" alt="image" src="https://github.com/user-attachments/assets/3b1bc5a0-16f1-4ddd-9e54-0429cf9b8d1f" />
 
 **1. SR Flip-Flop**
 
 Set-Reset Flip-Flop. Used to set or reset the output.
 
-[File:JK Flip-flop (Simple) Symbol.svg - Wikimedia Commons](https://images.openai.com/static-rsc-4/oQ-CHqoI-vEHi1lM6XllbyU6IWZ99UKN4VJosp7iDCLRGT83S--NcInY6vUAx2tjEdTGGjTlYQSrlR4B0GzulJqoI7xlg0v25YPKtY4Ije5NhVVWu8FwPiP5a7uONQtf2rDE2bsjqNNzhodVzpMs41h--BVAiPvp1yiYU1un4xE?purpose=inline)
+[File:JK Flip-flop (Simple) Symbol.svg - Wikimedia Commons]
+<img width="572" height="547" alt="image" src="https://github.com/user-attachments/assets/ab1e299e-2095-4119-9cc0-65842993312e" />
+
 
 **2. JK Flip-Flop**
 
